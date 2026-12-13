@@ -1,0 +1,14 @@
+# Virtual environments (adjust name if yours is .venv or env)
+venv/
+.idea/
+__pycache__/
+.venv/
+env/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets (API keys, database URLs)
+.env
